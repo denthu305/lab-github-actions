@@ -1,6 +1,7 @@
 # lab-github-actions
 
 [![Build Status](https://github.com/denthu305/lab-github-actions/actions/workflows/workflow.yml/badge.svg)](https://github.com/denthu305/lab-github-actions/actions)
+[![codecov](https://codecov.io/github/denthu305/lab-github-actions/graph/badge.svg?token=4DLQDEDRLM)](https://codecov.io/github/denthu305/lab-github-actions)
 
 This is for NYU DevOps lab on using GitHub Actions with Redis for Continuous Integration
 
